@@ -1,8 +1,17 @@
-BirthdayCollator is a lightweight full-stack application built with .NET 9, C#, and a React
-(Vite) frontend. It retrieves and normalizes significant (round number or aged) birthday data
-from date-based sources, applies consistent cleanup rules, and presents results through a
-modern UI. Users can optionally generate AI-powered summaries for each person by
-providing their own OpenAI API key.
+## Notes
+BirthdayCollator is currently intended for local development.
 
-The project emphasizes clean architecture, async workflows, reusable components, and
-predictable data pipelines.
+The application retrieves information from public sources including Wikipedia.
+These services aggressively rate limit requests originating from cloud provider IP
+ranges, making a straightforward cloud deployment impractical without additional
+caching, alternative data providers, or background synchronization. 
+
+
+## Highlights
+
+- Aggregates data from multiple public REST APIs
+- Coordinates concurrent requests while respecting external rate limits
+- Uses Microsoft Semantic Kernel for AI-assisted summaries
+- Caches metadata to reduce duplicate API requests
+- React front-end with ASP.NET Core backend
+- Local orchestration using .NET Aspire
