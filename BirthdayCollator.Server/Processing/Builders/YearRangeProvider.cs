@@ -12,7 +12,13 @@ public sealed class YearRangeProvider : IYearRangeProvider
         IEnumerable<int> targetAges = first.Concat(Enumerable.Range(85, 21));
         _defaults = [.. targetAges.Select(age => (cur - age).ToString()).OrderByDescending(y => y)];
         int startYear = cur - 100;
-        _genarianYears = [.. Enumerable.Range(startYear, 11).Select(y => y.ToString()).Reverse(), $"{startYear}-pre"];
+        _genarianYears = [
+      .. Enumerable.Range(startYear - 1, 9)
+        .Select(y => y.ToString())
+        .Reverse(),
+        $"{startYear - 1}-pre"
+  ];
+
     }
 
     public IReadOnlyList<int> GetOldRangeYears()
