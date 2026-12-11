@@ -1,6 +1,8 @@
 ﻿var builder = DistributedApplication.CreateBuilder(args);
 
-var server = builder.AddProject<Projects.BirthdayCollator_Server>("server")
+var server = builder.AddDotnetProject(
+                        "server",
+                        "../BirthdayCollator.Server/BirthdayCollator.Server.csproj")
                     .WithExternalHttpEndpoints();
 
 builder.AddViteApp("frontend", "../BirthdayCollator.Client")
