@@ -4,12 +4,12 @@ public static class WikipediaDomNavigator
 {
     public static List<HtmlNode> ExtractBirthLiNodes(HtmlDocument htmlDoc)
     {
-        HtmlNode birthsHeader = htmlDoc.DocumentNode.SelectSingleNode(XPathSelectors.YearBirthsHeader);
+        HtmlNode? birthsHeader = htmlDoc.DocumentNode.SelectSingleNode(XPathSelectors.YearBirthsHeader);
         if (birthsHeader == null) return [];
 
         List<HtmlNode> results = [];
 
-        for (HtmlNode node = birthsHeader.NextSibling; node != null; node = node.NextSibling)
+        for (HtmlNode? node = birthsHeader.NextSibling; node != null; node = node.NextSibling)
         {
             if (node.NodeType == HtmlNodeType.Element &&
                 node.Name.Equals("h2", StringComparison.OrdinalIgnoreCase))
