@@ -14,7 +14,7 @@ export function useBirthdays(activeYear) {
     const [fetchedDate, setFetchedDate] = useState({ m: null, d: null });
     const [years, setYears] = useState([]);
 
-    const page_size = 20;
+    const PAGE_SIZE = 20;
 
     useEffect(() => setPage(1), [results]);
 
@@ -63,11 +63,11 @@ export function useBirthdays(activeYear) {
 
     const isStale = fetchedDate.m !== null && (fetchedDate.m !== month || fetchedDate.d !== day);
 
-    const totalPages = Math.max(1, Math.ceil(results.length / page_size));
+    const totalPages = Math.max(1, Math.ceil(results.length / PAGE_SIZE));
 
     const currentItems = results.slice(
-        (page - 1) * page_size,
-        page * page_size
+        (page - 1) * PAGE_SIZE,
+        page * PAGE_SIZE
     );
     // ------------------------------
 
