@@ -1,13 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.10.12120.281 insiders
+VisualStudioVersion = 18.10.12120.281
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BirthdayCollator.Server", "BirthdayCollator.Server\BirthdayCollator.Server.csproj", "{1E09CD22-EB14-EE7D-C663-9971F647F386}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BirthdayCollator.AppHost", "BirthdayCollator.AppHost\BirthdayCollator.AppHost.csproj", "{2EFBAFA1-CC59-E019-C57D-86BF182D811C}"
 EndProject
 Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "birthdaycollator.client", "BirthdayCollator.Client\birthdaycollator.client.esproj", "{D550AA19-CF03-818C-22D6-0623DA88DFA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BirthdayCollator.DailyEmail", "BirthdayCollator.DailyEmail\BirthdayCollator.DailyEmail.csproj", "{2778C5CF-6846-4E15-BB7B-EC553E293203}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -29,6 +31,10 @@ Global
 		{D550AA19-CF03-818C-22D6-0623DA88DFA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D550AA19-CF03-818C-22D6-0623DA88DFA7}.Release|Any CPU.Build.0 = Release|Any CPU
 		{D550AA19-CF03-818C-22D6-0623DA88DFA7}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{2778C5CF-6846-4E15-BB7B-EC553E293203}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2778C5CF-6846-4E15-BB7B-EC553E293203}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2778C5CF-6846-4E15-BB7B-EC553E293203}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2778C5CF-6846-4E15-BB7B-EC553E293203}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
